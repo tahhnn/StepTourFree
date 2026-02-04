@@ -292,16 +292,3 @@ Library tự động:
 ## 📄 License
 
 MIT License - Tự do sử dụng cho cả dự án cá nhân và thương mại
-
-## 🤝 Đóng góp
-
-Mọi đóng góp đều được chào đón! Hãy tạo issue hoặc pull request.
-
-## 📞 Liên hệ
-
-- GitHub: [your-repo]
-- Email: your-email@example.com
-
----
-
-Made with ❤️ by [Your Name]
