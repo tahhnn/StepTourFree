@@ -2,16 +2,16 @@
 
 Thư viện JavaScript nhẹ và mạnh mẽ để tạo hướng dẫn từng bước (step-by-step tour) cho người dùng.
 
-## ✨ Tính năng
+## Tính năng
 
-- ✅ **Không phụ thuộc**: Vanilla JavaScript, không cần thư viện bên ngoài
-- 🎨 **Tùy chỉnh cao**: Màu sắc, vị trí, padding, animation
-- 📱 **Responsive**: Tự động điều chỉnh vị trí tooltip
-- ⚡ **Hiệu suất cao**: Smooth animations và transitions
-- 🌍 **Đa ngôn ngữ**: Dễ dàng tùy chỉnh ngôn ngữ
-- 🎯 **Auto-scroll**: Tự động cuộn đến element được highlight
+- **Không phụ thuộc**: Vanilla JavaScript, không cần thư viện bên ngoài
+- **Tùy chỉnh cao**: Màu sắc, vị trí, padding, animation
+- **Responsive**: Tự động điều chỉnh vị trí tooltip
+- **Hiệu suất cao**: Smooth animations và transitions
+- **Đa ngôn ngữ**: Dễ dàng tùy chỉnh ngôn ngữ
+- **Auto-scroll**: Tự động cuộn đến element được highlight
 
-## 🚀 Cài đặt
+## Cài đặt
 
 ### Cách 1: Nhúng trực tiếp
 
@@ -25,7 +25,7 @@ Thư viện JavaScript nhẹ và mạnh mẽ để tạo hướng dẫn từng b
 import StepTour from './step-tour.js';
 ```
 
-## 📖 Sử dụng cơ bản
+## Sử dụng cơ bản
 
 ```javascript
 // Khởi tạo tour
@@ -59,7 +59,7 @@ const tour = new StepTour({
 tour.start();
 ```
 
-## ⚙️ Cấu hình
+## Cấu hình
 
 ### Options
 
@@ -94,7 +94,7 @@ tour.start();
 }
 ```
 
-## 📋 Ví dụ nâng cao
+## Ví dụ nâng cao
 
 ### Ví dụ 1: Tour đơn giản
 
@@ -178,7 +178,7 @@ dynamicTour.addSteps([
 dynamicTour.start();
 ```
 
-## 🎨 Tùy chỉnh CSS
+## Tùy chỉnh CSS
 
 Bạn có thể override CSS classes sau:
 
@@ -200,7 +200,7 @@ Bạn có thể override CSS classes sau:
 }
 ```
 
-## 🔧 API Methods
+## API Methods
 
 ### `start()`
 Bắt đầu tour từ bước đầu tiên
@@ -253,7 +253,7 @@ Kết thúc và dọn dẹp tour
 tour.end();
 ```
 
-## 🌟 Best Practices
+## Best Practices
 
 1. **Giữ nội dung ngắn gọn**: Mỗi bước nên chỉ giải thích một điều
 2. **Sử dụng vị trí hợp lý**: Chọn position phù hợp để tooltip không bị che
@@ -261,7 +261,7 @@ tour.end();
 4. **Test trên nhiều màn hình**: Đảm bảo tour hoạt động tốt trên mobile
 5. **Cho phép bỏ qua**: Luôn có option để user bỏ qua tour
 
-## 🐛 Xử lý lỗi
+## Xử lý lỗi
 
 ```javascript
 const tour = new StepTour({
@@ -274,14 +274,14 @@ const tour = new StepTour({
 tour.start();
 ```
 
-## 📱 Responsive Design
+## Responsive Design
 
 Library tự động:
 - Điều chỉnh vị trí tooltip để không ra ngoài viewport
 - Scroll element vào view
 - Tính toán lại position khi window resize
 
-## 🎯 Use Cases
+## Use Cases
 
 - Onboarding người dùng mới
 - Giới thiệu tính năng mới
@@ -289,6 +289,6 @@ Library tự động:
 - Product tours
 - Tutorial tương tác
 
-## 📄 License
+## License
 
 MIT License - Tự do sử dụng cho cả dự án cá nhân và thương mại
