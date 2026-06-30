@@ -1,4 +1,4 @@
-# 🎯 StepTour - Thư viện Step-by-Step Guide
+# StepTour - Thư viện Step-by-Step Guide
 
 Thư viện JavaScript nhẹ và mạnh mẽ để tạo hướng dẫn từng bước (step-by-step tour) cho người dùng.
 
